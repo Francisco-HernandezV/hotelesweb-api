@@ -1,0 +1,14 @@
+{
+  "name": "hotelesweb-api",
+  "version": "1.0.0",
+  "description": "API de HotelesWeb: reservaciones por fecha y catálogo de hoteles de Huejutla. Sin frameworks.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node dev-server.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}
